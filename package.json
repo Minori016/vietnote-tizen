@@ -1,0 +1,22 @@
+{
+  "name": "vietnote-tizen-mod",
+  "appName": "VietNote Dub",
+  "version": "0.1.0",
+  "description": "Dich phu de va long tieng Viet realtime cho YouTube tren Samsung Tizen TV qua VietNote desktop host.",
+  "packageType": "mods",
+  "websiteURL": "https://www.youtube.com/tv",
+  "main": "dist/userScript.js",
+  "serviceFile": "dist/service.js",
+  "keys": [
+    "ColorF0Red",
+    "ColorF1Green",
+    "ColorF2Yellow",
+    "ColorF3Blue",
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaFastForward",
+    "MediaRewind"
+  ],
+  "license": "MIT"
+}
